@@ -1,4 +1,4 @@
-const CACHE_NAME = 'noordaily-cache-v6';
+const CACHE_NAME = 'noordaily-cache-v7';
 
 // Essential initial assets to cache on install
 const PRECACHE_ASSETS = [

@@ -1,14 +1,9 @@
 {
-  "id": "/?source=pwa",
+  "id": "/",
   "short_name": "NoorDaily",
   "name": "NoorDaily - Your Islamic Daily Companion",
   "description": "Comprehensive Islamic companion featuring digital Tasbih, Arabic books library, authentic Adhkar, visual guides, personal notes, and offline-first persistence.",
   "icons": [
-    {
-      "src": "/favicon.ico",
-      "sizes": "16x16 32x32 48x48 64x64",
-      "type": "image/x-icon"
-    },
     {
       "src": "/logo-64.png",
       "type": "image/png",
@@ -47,6 +42,7 @@
     }
   ],
   "start_url": "/",
+  "scope": "/",
   "background_color": "#064E3B",
   "theme_color": "#064E3B",
   "display": "standalone",
