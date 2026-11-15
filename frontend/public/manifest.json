@@ -4,8 +4,8 @@
   "description": "Comprehensive Islamic companion featuring digital Tasbih, Arabic books library, authentic Adhkar, visual guides, personal notes, and offline-first persistence.",
   "icons": [
     {
-      "src": "/favicon.svg",
-      "type": "image/svg+xml",
+      "src": "/logo.png",
+      "type": "image/png",
       "sizes": "192x192 512x512",
       "purpose": "any maskable"
     }
@@ -19,4 +19,3 @@
   "lang": "en",
   "dir": "auto"
 }
-

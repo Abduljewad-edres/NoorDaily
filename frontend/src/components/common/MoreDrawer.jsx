@@ -63,9 +63,11 @@ export const MoreDrawer = ({ isOpen, onClose }) => {
       >
         <div className="flex items-center justify-between pb-3 border-b border-gray-100 dark:border-gray-800">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-[#064E3B] text-[#D4AF37] flex items-center justify-center">
-              <Sparkles className="w-4 h-4" />
-            </div>
+            <img
+              src="/logo.png"
+              alt="NoorDaily"
+              className="w-8 h-8 rounded-lg object-cover border border-amber-400/40 shrink-0"
+            />
             <div>
               <h2 className="font-bold text-gray-900 dark:text-white text-base">
                 {t('nav.more')}

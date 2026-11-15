@@ -93,17 +93,24 @@ export const Home = () => {
         <div className="absolute top-0 right-0 w-64 h-64 bg-radial from-amber-400/10 via-transparent to-transparent -mr-16 -mt-16 pointer-events-none" />
         
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div className="space-y-2">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-800/80 border border-emerald-600/40 text-xs text-amber-300 font-medium">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>{t('home.welcome')}</span>
+          <div className="flex items-start gap-3.5">
+            <img
+              src="/logo.png"
+              alt="NoorDaily"
+              className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl object-cover shadow-md border-2 border-amber-400/50 shrink-0"
+            />
+            <div className="space-y-1.5">
+              <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-emerald-800/80 border border-emerald-600/40 text-xs text-amber-300 font-medium">
+                <Sparkles className="w-3.5 h-3.5" />
+                <span>{t('home.welcome')}</span>
+              </div>
+              <h2 className="text-xl sm:text-2xl font-bold tracking-tight">
+                {t('home.guestGreeting')}
+              </h2>
+              <p className="text-emerald-100/80 text-xs sm:text-sm max-w-md">
+                Strengthen your connection with Allah through remembrance, authentic knowledge, and beneficial Islamic routines.
+              </p>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">
-              {t('home.guestGreeting')}
-            </h2>
-            <p className="text-emerald-100/80 text-sm max-w-md">
-              Strengthen your connection with Allah through remembrance, authentic knowledge, and beneficial Islamic routines.
-            </p>
           </div>
 
           <div className="flex items-center gap-3 bg-emerald-950/60 p-4 rounded-2xl border border-emerald-800/50 backdrop-blur-xs">

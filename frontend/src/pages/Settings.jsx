@@ -262,7 +262,11 @@ export const Settings = () => {
 
       {/* About Box */}
       <div className="p-5 rounded-3xl bg-emerald-50/70 dark:bg-emerald-950/40 border border-emerald-100 dark:border-emerald-900/40 flex items-center gap-3">
-        <Sparkles className="w-6 h-6 text-[#064E3B] dark:text-[#D4AF37] shrink-0" />
+        <img
+          src="/logo.png"
+          alt="NoorDaily"
+          className="w-12 h-12 rounded-2xl object-cover shadow-sm border border-amber-400/40 shrink-0"
+        />
         <div>
           <h4 className="font-bold text-xs text-emerald-950 dark:text-emerald-200">
             {t('app.name')} — {t('app.tagline')}

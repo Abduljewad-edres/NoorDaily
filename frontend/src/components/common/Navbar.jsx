@@ -45,9 +45,11 @@ export const Navbar = () => {
       <div className="max-w-6xl mx-auto px-4 py-2.5 flex items-center justify-between">
         {/* Brand & Date */}
         <div className="flex items-center space-x-3 rtl:space-x-reverse">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#D4AF37] to-amber-600 flex items-center justify-center shadow-inner">
-            <Sparkles className="w-6 h-6 text-[#064E3B]" />
-          </div>
+          <img
+            src="/logo.png"
+            alt="NoorDaily"
+            className="w-10 h-10 rounded-xl object-cover shadow-md border border-amber-400/50 shrink-0"
+          />
           <div>
             <div className="flex items-center gap-2">
               <h1 className="font-bold text-lg leading-tight tracking-wide text-white">
