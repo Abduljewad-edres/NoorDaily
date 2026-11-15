@@ -1,12 +1,16 @@
-const CACHE_NAME = 'noordaily-cache-v4';
+const CACHE_NAME = 'noordaily-cache-v5';
 
 // Essential initial assets to cache on install
 const PRECACHE_ASSETS = [
   '/',
   '/index.html',
   '/manifest.json',
+  '/favicon.ico',
   '/logo.png',
+  '/logo-64.png',
+  '/logo-128.png',
   '/logo-192.png',
+  '/logo-256.png',
   '/logo-512.png',
   '/favicon.svg',
   '/icons.svg',
