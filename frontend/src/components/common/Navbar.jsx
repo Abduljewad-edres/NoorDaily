@@ -16,7 +16,7 @@ import {
 
 export const Navbar = () => {
   const { t, i18n } = useTranslation();
-  const { theme, setTheme } = useTheme();
+  const { theme, toggleTheme, isDark } = useTheme();
   const { isGuest, isOnline } = useAuth();
   const [langMenuOpen, setLangMenuOpen] = useState(false);
 
@@ -34,10 +34,6 @@ export const Navbar = () => {
   const handleLanguageChange = (code) => {
     i18n.changeLanguage(code);
     setLangMenuOpen(false);
-  };
-
-  const toggleTheme = () => {
-    setTheme(theme === 'dark' ? 'light' : 'dark');
   };
 
   return (
@@ -111,7 +107,7 @@ export const Navbar = () => {
             className="p-2 rounded-lg bg-emerald-800/60 hover:bg-emerald-700/60 text-emerald-100 transition border border-emerald-700/40"
             title="Toggle theme"
           >
-            {theme === 'dark' ? (
+            {isDark ? (
               <Sun className="w-4 h-4 text-amber-300" />
             ) : (
               <Moon className="w-4 h-4 text-emerald-100" />

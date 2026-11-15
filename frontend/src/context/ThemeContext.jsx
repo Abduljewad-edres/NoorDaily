@@ -7,14 +7,23 @@ export const ThemeProvider = ({ children }) => {
     return localStorage.getItem('noordaily_theme') || 'system';
   });
 
+  const [isDark, setIsDark] = useState(() => {
+    if (typeof window === 'undefined') return false;
+    const saved = localStorage.getItem('noordaily_theme') || 'system';
+    if (saved === 'dark') return true;
+    if (saved === 'light') return false;
+    return window.matchMedia('(prefers-color-scheme: dark)').matches;
+  });
+
   useEffect(() => {
     const root = document.documentElement;
     const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
 
     const applyTheme = () => {
-      const isDark =
+      const activeIsDark =
         theme === 'dark' || (theme === 'system' && mediaQuery.matches);
-      if (isDark) {
+      setIsDark(activeIsDark);
+      if (activeIsDark) {
         root.classList.add('dark');
       } else {
         root.classList.remove('dark');
@@ -32,12 +41,16 @@ export const ThemeProvider = ({ children }) => {
     return () => mediaQuery.removeEventListener('change', listener);
   }, [theme]);
 
+  const toggleTheme = () => {
+    const nextTheme = isDark ? 'light' : 'dark';
+    setTheme(nextTheme);
+  };
+
   return (
-    <ThemeContext.Provider value={{ theme, setTheme }}>
+    <ThemeContext.Provider value={{ theme, setTheme, isDark, toggleTheme }}>
       {children}
     </ThemeContext.Provider>
   );
 };
 
 export const useTheme = () => useContext(ThemeContext);
-
