@@ -1,12 +1,18 @@
-const CACHE_NAME = 'noordaily-cache-v1';
+const CACHE_NAME = 'noordaily-cache-v2';
+
+// Essential initial assets to cache on install
 const PRECACHE_ASSETS = [
   '/',
   '/index.html',
   '/manifest.json',
   '/favicon.svg',
-  '/icons.svg'
+  '/icons.svg',
+  '/books/cover-usool.svg',
+  '/books/cover-nawawi.svg',
+  '/books/cover-salah.svg'
 ];
 
+// Install: Cache essential assets immediately
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
@@ -15,6 +21,7 @@ self.addEventListener('install', (event) => {
   );
 });
 
+// Activate: Clean up older caches and claim clients immediately
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) => {
@@ -29,27 +36,59 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+// Fetch: Cache-First for PWA app shell, assets & offline experience
 self.addEventListener('fetch', (event) => {
-  // Only handle GET requests and skip chrome-extension or external analytics
+  // Only intercept GET requests
   if (event.request.method !== 'GET') return;
 
+  const url = new URL(event.request.url);
+
+  // Do NOT cache backend API calls (/api/*)
+  if (url.pathname.startsWith('/api/')) {
+    return;
+  }
+
+  // Navigation requests (HTML pages): Serve cached index.html FIRST
+  // This prevents Render's "Service Waking Up" page from intercepting the installed app!
+  if (event.request.mode === 'navigate') {
+    event.respondWith(
+      caches.match('/index.html').then((cached) => {
+        if (cached) {
+          // Revalidate in background when online
+          fetch(event.request).then((networkResponse) => {
+            if (networkResponse && networkResponse.status === 200) {
+              caches.open(CACHE_NAME).then((cache) => {
+                cache.put('/index.html', networkResponse.clone());
+              });
+            }
+          }).catch(() => {/* Offline */});
+
+          return cached;
+        }
+
+        // If not yet in cache, fetch from network
+        return fetch(event.request).then((networkResponse) => {
+          if (networkResponse && networkResponse.status === 200) {
+            const copy = networkResponse.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put('/index.html', copy));
+          }
+          return networkResponse;
+        });
+      })
+    );
+    return;
+  }
+
+  // Static assets (JS, CSS, SVGs, Fonts, Images): Cache-First strategy
   event.respondWith(
     caches.match(event.request).then((cachedResponse) => {
       if (cachedResponse) {
-        // Return cached, and revalidate in background
-        fetch(event.request).then((networkResponse) => {
-          if (networkResponse && networkResponse.status === 200) {
-            caches.open(CACHE_NAME).then((cache) => {
-              cache.put(event.request, networkResponse.clone());
-            });
-          }
-        }).catch(() => {/* Offline */});
-
         return cachedResponse;
       }
 
+      // If not cached, fetch from network and cache for subsequent offline launches
       return fetch(event.request).then((networkResponse) => {
-        if (!networkResponse || networkResponse.status !== 200 || networkResponse.type !== 'basic') {
+        if (!networkResponse || networkResponse.status !== 200) {
           return networkResponse;
         }
 
@@ -59,13 +98,7 @@ self.addEventListener('fetch', (event) => {
         });
 
         return networkResponse;
-      }).catch(() => {
-        // Fallback for navigation requests
-        if (event.request.mode === 'navigate') {
-          return caches.match('/index.html');
-        }
       });
     })
   );
 });
-
