@@ -1,0 +1,150 @@
+{
+  "app": {
+    "name": "ኑር ዴይሊ",
+    "tagline": "የእለት ተእለት ኢስላማዊ ጓደኛዎ"
+  },
+  "nav": {
+    "home": "ዋና ገጽ",
+    "tasbih": "ተስቢሕ",
+    "books": "መጽሐፍት",
+    "adhkar": "አዝካር",
+    "images": "መመሪያዎች",
+    "more": "ተጨማሪ",
+    "tips": "ኢስላማዊ ምክሮች",
+    "notes": "ማስታወሻዎች",
+    "favorites": "ተወዳጆች",
+    "settings": "ቅንብሮች",
+    "profile": "መገለጫ"
+  },
+  "home": {
+    "welcome": "አሰላሙ አለይኩም ወራሕመቱላህ",
+    "guestGreeting": "እንኳን ወደ ኑር ዴይሊ በደህና መጡ",
+    "dailyReminder": "የእለቱ ኢስላማዊ ማስታወሻ",
+    "quickActions": "ፈጣን መዳረሻ",
+    "recentContent": "የቅርብ ንባብ",
+    "todayDhikr": "የዛሬው ተስቢሕ",
+    "exploreAdhkar": "የእለት አዝካር",
+    "exploreBooks": "ኢስላማዊ ቤተ-መጽሐፍት",
+    "exploreGuides": "ምስላዊ መመሪያዎች",
+    "hijriDateLoading": "የሂጅሪ ቀን በመጫን ላይ..."
+  },
+  "tasbih": {
+    "title": "ዲጂታል ተስቢሕ",
+    "subtitle": "አላህን በሁሉም ጊዜ ያስታውሱ",
+    "tapToCount": "ለመቁጠር ይንኩ",
+    "reset": "ዳግም ጀምር",
+    "undo": "ይመለሱ",
+    "target": "ግብ",
+    "targetReached": "አልሐምዱሊላህ! ግብዎን አሳክተዋል።",
+    "selectDhikr": "ዚክር ይምረጡ",
+    "customDhikr": "የግል ዚክር",
+    "addCustom": "ዚክር ጨምር",
+    "sound": "ድምፅ",
+    "vibrate": "ንዝረት",
+    "history": "የቁጥር ታሪክ",
+    "totalCount": "አጠቃላይ ድምር",
+    "sessionSaved": "በስልክዎ ላይ ተቀምጧል"
+  },
+  "books": {
+    "title": "ኢስላማዊ መጽሐፍት",
+    "subtitle": "ትክክለኛ የአረብኛ ኪታቦች እና መመሪያዎች",
+    "search": "መጽሐፍትን ወይም ጸሐፊዎችን ይፈልጉ...",
+    "categories": "ክፍሎች",
+    "all": "ሁሉም መጽሐፍት",
+    "readNow": "አሁን ያንብቡ",
+    "continueReading": "ንባብዎን ይቀጥሉ",
+    "page": "ገጽ",
+    "chapter": "ምዕራፍ",
+    "bookmark": "ገጽ ምልክት ያድርጉ",
+    "author": "ጸሐፊ",
+    "source": "ምንጭ",
+    "offlineAvailable": "ያለ ኢንተርኔት ይሰራል"
+  },
+  "adhkar": {
+    "title": "የእለት ተእለት አዝካሮች",
+    "subtitle": "ከቁርኣንና ከሐዲስ የተገኙ ትክክለኛ ዱዓዎች",
+    "morning": "የጠዋት አዝካር",
+    "evening": "የማታ አዝካር",
+    "afterSalah": "ከሶላት በኋላ",
+    "sleeping": "ከመተኛት በፊት",
+    "waking": "ከእንቅልፍ ሲነቁ",
+    "eating": "የምግብ እና መጠጥ",
+    "travel": "የጉዞ ዱዓዎች",
+    "home": "የቤት ውስጥ ዱዓዎች",
+    "repetition": "ድግግሞሽ",
+    "source": "ምንጭ",
+    "tapToCount": "ቁጠር",
+    "completed": "ተጠናቋል"
+  },
+  "images": {
+    "title": "ምስላዊ ኢስላማዊ መመሪያዎች",
+    "subtitle": "ደረጃ በደረጃ የሚታዩ የሶላት እና ዉዱእ መመሪያዎች",
+    "categories": {
+      "all": "ሁሉም",
+      "salah": "የሶላት አሰጋገድ",
+      "wudu": "የዉዱእ አደራረግ",
+      "practices": "የእለት ተግባራት",
+      "manners": "ስነ-ምግባር",
+      "reminders": "ማስታወሻዎች"
+    },
+    "viewFullscreen": "በሙሉ ገጽ እይ",
+    "zoom": "አጉላ",
+    "saveFavorite": "ወደ ተወዳጆች አስቀምጥ",
+    "share": "አጋራ"
+  },
+  "tips": {
+    "title": "ኢስላማዊ ምክሮች እና ማስታወሻዎች",
+    "subtitle": "ጠቃሚ የህይወት መመሪያዎች እና ጥበቦች",
+    "categories": {
+      "all": "ሁሉም ምክሮች",
+      "manners": "ስነ-ምግባር",
+      "family": "ቤተሰብ እና ማህበረሰብ",
+      "worship": "ኢባዳህ እና ጽናት",
+      "lifestyle": "የህይወት ዘይቤ"
+    },
+    "copy": "ቅዳ",
+    "copied": "ተቀድቷል!",
+    "share": "አጋራ"
+  },
+  "notes": {
+    "title": "የግል ማስታወሻዎች",
+    "subtitle": "የተማሯቸውን እና ያነበቧቸውን ያስቀምጡ",
+    "addNote": "አዲስ ማስታወሻ",
+    "editNote": "አስተካክል",
+    "save": "አስቀምጥ",
+    "delete": "አጥፋ",
+    "search": "ፈልግ...",
+    "empty": "እስካሁን ምንም ማስታወሻ የለም።",
+    "offlineNotice": "በመሳሪያዎ ላይ በደህንነት ተቀምጧል።"
+  },
+  "settings": {
+    "title": "ቅንብሮች",
+    "language": "ቋንቋ",
+    "theme": "ገጽታ",
+    "dark": "ጨለማ ሁነታ",
+    "light": "ብሩህ ሁነታ",
+    "system": "የስርዓቱ ምርጫ",
+    "feedback": "ንዝረት እና ድምፅ",
+    "vibration": "ንዝረት በጣት ንክኪ",
+    "clickSound": "የጠቅታ ድምፅ",
+    "offlineData": "ያለ ኢንተርኔት መረጃዎች",
+    "storageUsed": "ጥቅም ላይ የዋለ ቦታ",
+    "clearData": "መሸጎጫ አጽዳ",
+    "about": "ስለ ኑር ዴይሊ",
+    "version": "ስሪት"
+  },
+  "auth": {
+    "login": "ግባ",
+    "register": "አካውንት ክፈት",
+    "logout": "ውጣ",
+    "guestMode": "እንግዳ ሁነታ",
+    "guestNotice": "እንደ እንግዳ እየተጠቀሙ ነው። ሁሉም መረጃዎች በስልክዎ ላይ ተቀምጠዋል።",
+    "email": "ኢሜይል",
+    "password": "የይለፍ ቃል",
+    "fullName": "ሙሉ ስም",
+    "syncNow": "አሁን አመሳስል",
+    "synced": "ተመሳስሏል",
+    "offline": "ያለ ኢንተርኔት ሁነታ"
+  }
+}
+

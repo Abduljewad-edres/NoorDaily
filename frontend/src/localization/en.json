@@ -1,0 +1,150 @@
+{
+  "app": {
+    "name": "NoorDaily",
+    "tagline": "Your Islamic Daily Companion"
+  },
+  "nav": {
+    "home": "Home",
+    "tasbih": "Tasbih",
+    "books": "Books",
+    "adhkar": "Adhkar",
+    "images": "Guides",
+    "more": "More",
+    "tips": "Islamic Tips",
+    "notes": "Personal Notes",
+    "favorites": "Favorites",
+    "settings": "Settings",
+    "profile": "Profile"
+  },
+  "home": {
+    "welcome": "Peace be upon you",
+    "guestGreeting": "Welcome, dear seeker of knowledge",
+    "dailyReminder": "Daily Islamic Reminder",
+    "quickActions": "Quick Access",
+    "recentContent": "Recent Reading",
+    "todayDhikr": "Today's Tasbih",
+    "exploreAdhkar": "Daily Adhkar",
+    "exploreBooks": "Islamic Library",
+    "exploreGuides": "Visual Guides",
+    "hijriDateLoading": "Calculating Hijri date..."
+  },
+  "tasbih": {
+    "title": "Digital Tasbih",
+    "subtitle": "Remember Allah in every moment",
+    "tapToCount": "Tap to count",
+    "reset": "Reset",
+    "undo": "Undo",
+    "target": "Target",
+    "targetReached": "Alhamdulillah! Target reached.",
+    "selectDhikr": "Select Dhikr",
+    "customDhikr": "Custom Dhikr",
+    "addCustom": "Add Dhikr",
+    "sound": "Sound",
+    "vibrate": "Vibration",
+    "history": "Counting History",
+    "totalCount": "Total Count",
+    "sessionSaved": "Session saved locally"
+  },
+  "books": {
+    "title": "Islamic Books Library",
+    "subtitle": "Authentic Arabic texts and essential guides",
+    "search": "Search books, authors, or categories...",
+    "categories": "Categories",
+    "all": "All Books",
+    "readNow": "Read Book",
+    "continueReading": "Continue Reading",
+    "page": "Page",
+    "chapter": "Chapter",
+    "bookmark": "Bookmark Page",
+    "author": "Author",
+    "source": "Source",
+    "offlineAvailable": "Available Offline"
+  },
+  "adhkar": {
+    "title": "Daily Adhkar & Supplications",
+    "subtitle": "Authentic invocations from Quran & Sunnah",
+    "morning": "Morning Adhkar",
+    "evening": "Evening Adhkar",
+    "afterSalah": "After Salah",
+    "sleeping": "Before Sleeping",
+    "waking": "Upon Waking Up",
+    "eating": "Eating & Drinking",
+    "travel": "Travel & Journey",
+    "home": "Home Invocations",
+    "repetition": "Repeats",
+    "source": "Reference",
+    "tapToCount": "Count",
+    "completed": "Completed"
+  },
+  "images": {
+    "title": "Visual Islamic Guides",
+    "subtitle": "Step-by-step visual education for worship & manners",
+    "categories": {
+      "all": "All Guides",
+      "salah": "Salah (Prayer)",
+      "wudu": "Wudu (Ablution)",
+      "practices": "Daily Practices",
+      "manners": "Manners & Etiquette",
+      "reminders": "Visual Reminders"
+    },
+    "viewFullscreen": "View Fullscreen",
+    "zoom": "Zoom",
+    "saveFavorite": "Save to Favorites",
+    "share": "Share Guide"
+  },
+  "tips": {
+    "title": "Islamic Tips & Reminders",
+    "subtitle": "Timeless wisdom and practical guidance for everyday life",
+    "categories": {
+      "all": "All Tips",
+      "manners": "Manners & Character",
+      "family": "Family & Society",
+      "worship": "Worship & Discipline",
+      "lifestyle": "Islamic Lifestyle"
+    },
+    "copy": "Copy Reminder",
+    "copied": "Copied to clipboard!",
+    "share": "Share"
+  },
+  "notes": {
+    "title": "Personal Islamic Notes",
+    "subtitle": "Reflections, book notes, and spiritual goals",
+    "addNote": "New Note",
+    "editNote": "Edit Note",
+    "save": "Save Note",
+    "delete": "Delete",
+    "search": "Search notes...",
+    "empty": "No notes yet. Create your first personal Islamic note!",
+    "offlineNotice": "Saved securely on your device."
+  },
+  "settings": {
+    "title": "Settings & Preferences",
+    "language": "Language",
+    "theme": "Theme",
+    "dark": "Dark Mode",
+    "light": "Light Mode",
+    "system": "System Default",
+    "feedback": "Haptic & Audio Feedback",
+    "vibration": "Vibration on Tap",
+    "clickSound": "Sound on Count",
+    "offlineData": "Offline Storage",
+    "storageUsed": "Local Storage Used",
+    "clearData": "Clear Local Cache",
+    "about": "About NoorDaily",
+    "version": "Version"
+  },
+  "auth": {
+    "login": "Sign In",
+    "register": "Create Account",
+    "logout": "Sign Out",
+    "guestMode": "Guest Mode Active",
+    "guestNotice": "You are using NoorDaily as a guest. All data is saved on your device. Create an account to sync across devices.",
+    "email": "Email Address",
+    "password": "Password",
+    "fullName": "Full Name",
+    "syncNow": "Sync Now",
+    "synced": "Cloud Synchronized",
+    "offline": "Offline Mode"
+  }
+}
+

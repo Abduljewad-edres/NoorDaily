@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gradNawawi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F766E" />
+      <stop offset="100%" stop-color="#042F24" />
+    </linearGradient>
+    <pattern id="islamicPattern2" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M15 0 L30 15 L15 30 L0 15 Z" fill="none" stroke="#D4AF37" stroke-width="0.5" opacity="0.2"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="600" fill="url(#gradNawawi)" rx="12"/>
+  <rect width="400" height="600" fill="url(#islamicPattern2)" rx="12"/>
+  <rect x="25" y="25" width="350" height="550" fill="none" stroke="#D4AF37" stroke-width="2" rx="8" opacity="0.8"/>
+  <rect x="35" y="35" width="330" height="530" fill="none" stroke="#D4AF37" stroke-width="0.8" rx="6" opacity="0.5"/>
+  
+  <circle cx="200" cy="220" r="80" fill="#042F24" stroke="#D4AF37" stroke-width="2"/>
+  <circle cx="200" cy="220" r="72" fill="none" stroke="#D4AF37" stroke-dasharray="4,4" stroke-width="1"/>
+  
+  <text x="200" y="215" font-family="'Amiri', 'Noto Sans Arabic', serif" font-size="28" font-weight="bold" fill="#F8FAF5" text-anchor="middle">الأربعون</text>
+  <text x="200" y="248" font-family="'Amiri', 'Noto Sans Arabic', serif" font-size="24" fill="#D4AF37" text-anchor="middle">النووية</text>
+  
+  <text x="200" y="380" font-family="'Amiri', 'Noto Sans Arabic', serif" font-size="16" fill="#F8FAF5" opacity="0.9" text-anchor="middle">المؤلف</text>
+  <text x="200" y="410" font-family="'Amiri', 'Noto Sans Arabic', serif" font-size="18" font-weight="bold" fill="#D4AF37" text-anchor="middle">الإمام يحيى بن شرف النووي</text>
+  
+  <line x1="120" y1="440" x2="280" y2="440" stroke="#D4AF37" stroke-width="1" opacity="0.6"/>
+  <text x="200" y="520" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#F8FAF5" letter-spacing="3" opacity="0.7" text-anchor="middle">NOORDAILY ISLAMIC LIBRARY</text>
+</svg>
+

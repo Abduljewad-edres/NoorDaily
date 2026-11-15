@@ -1,0 +1,150 @@
+{
+  "app": {
+    "name": "NoorDaily",
+    "tagline": "Hiriyaa Keessan Isa Guyyaa Guyyaa"
+  },
+  "nav": {
+    "home": "Fuula Duraa",
+    "tasbih": "Tasbiiha",
+    "books": "Kitaabban",
+    "adhkar": "Azkara",
+    "images": "Qajeelfama",
+    "more": "Dabalata",
+    "tips": "Gorsa Islaamaa",
+    "notes": "Yaadannoo",
+    "favorites": "Jaallatamoo",
+    "settings": "Qindaa'ina",
+    "profile": "Eenyummaa"
+  },
+  "home": {
+    "welcome": "Assalaamu Aleykum Warahmatullaahi",
+    "guestGreeting": "Baga gara NoorDaily nagaan dhuftan",
+    "dailyReminder": "Yaadachiisa Guyyaa",
+    "quickActions": "Kallattiin Seenuuf",
+    "recentContent": "Dhiheenyatti Kan Dubbifame",
+    "todayDhikr": "Tasbiiha Guyyaa Har'aa",
+    "exploreAdhkar": "Azkara Guyyaa fi Halkan",
+    "exploreBooks": "Mana Kitaabaa Islaamaa",
+    "exploreGuides": "Qajeelfamoota Fakkiin Deeggaraman",
+    "hijriDateLoading": "Guyyaa Hijrii fe'aa jira..."
+  },
+  "tasbih": {
+    "title": "Tasbiiha Dijitaalaa",
+    "subtitle": "Yeroo hunda Allaah yaadadhaa",
+    "tapToCount": "Lakkaa'uuf Tuqi",
+    "reset": "Irra Deebi'i",
+    "undo": "Duraatti Deebi'i",
+    "target": "Galma",
+    "targetReached": "Alhamdulillah! Galma keessan geessaniittu.",
+    "selectDhikr": "Zikrii Filadhaa",
+    "customDhikr": "Zikrii Dhuunfaa",
+    "addCustom": "Zikrii Dabali",
+    "sound": "Sagalee",
+    "vibrate": "Hurgufama",
+    "history": "Seenaa Lakkoofsaa",
+    "totalCount": "Waliigala",
+    "sessionSaved": "Bilbila keessan irratti olkaawameera"
+  },
+  "books": {
+    "title": "Mana Kitaabaa Islaamaa",
+    "subtitle": "Kitaabban Afaan Arabaa sirrii fi qajeelfamoota bu'uuraa",
+    "search": "Kitaabban ykn barreessitoota barbaadaa...",
+    "categories": "Kutaalee",
+    "all": "Kitaabban Hunda",
+    "readNow": "Amma Dubbisi",
+    "continueReading": "Dubbisa Itti Fufi",
+    "page": "Fuula",
+    "chapter": "Boqonnaa",
+    "bookmark": "Fuula Mallatteessi",
+    "author": "Barreessaa",
+    "source": "Madda",
+    "offlineAvailable": "Interneeta Malee Hojjeta"
+  },
+  "adhkar": {
+    "title": "Azkara fi Du'aa'ii Guyyaa Guyyaa",
+    "subtitle": "Qur'aanaa fi Hadiisa irraa du'aa'iiwwan fudhatama qaban",
+    "morning": "Azkara Ganamaa",
+    "evening": "Azkara Galgalaa",
+    "afterSalah": "Salata Booda",
+    "sleeping": "Rafiitii Dura",
+    "waking": "Hirriba Ka'uu",
+    "eating": "Nyaataa fi Dhugaatii",
+    "travel": "Imala",
+    "home": "Manni Seenuu fi Ba'uu",
+    "repetition": "Irra Deddeebii",
+    "source": "Madda",
+    "tapToCount": "Lakkaa'i",
+    "completed": "Xumurameera"
+  },
+  "images": {
+    "title": "Qajeelfama Fakkiin Deeggarame",
+    "subtitle": "Ibaadaa fi amala gaarii tartiibaan baruuf",
+    "categories": {
+      "all": "Hunda",
+      "salah": "Akkaataa Salaataa",
+      "wudu": "Akkaataa Wudhuu",
+      "practices": "Hojiiwwan Guyyaa",
+      "manners": "Amala Gaarii",
+      "reminders": "Yaadachiisota"
+    },
+    "viewFullscreen": "Guutummaatti Mul'isi",
+    "zoom": "Guddisi",
+    "saveFavorite": "Jaallatamootti Dabali",
+    "share": "Hiri"
+  },
+  "tips": {
+    "title": "Gorsa fi Yaadachiisa Islaamaa",
+    "subtitle": "Ogummaa fi qajeelfama jireenya guyyaa guyyaa",
+    "categories": {
+      "all": "Gorsa Hunda",
+      "manners": "Amala fi Naamusa",
+      "family": "Maatii fi Hawaasa",
+      "worship": "Ibaadaa fi Qajeelummaa",
+      "lifestyle": "Jireenya Islaamaa"
+    },
+    "copy": "Garagalchi",
+    "copied": "Garagalfameera!",
+    "share": "Hiri"
+  },
+  "notes": {
+    "title": "Yaadannoo Dhuunfaa",
+    "subtitle": "Barnoota, galma, fi wantoota barattan galmeessaa",
+    "addNote": "Yaadannoo Haaraa",
+    "editNote": "Gulaali",
+    "save": "Olkaawi",
+    "delete": "Haqi",
+    "search": "Barbaadi...",
+    "empty": "Yaadannoon hin jiru.",
+    "offlineNotice": "Nageenyaan meeshaa keessan irratti kuufameera."
+  },
+  "settings": {
+    "title": "Qindaa'ina",
+    "language": "Afaan",
+    "theme": "Bifa",
+    "dark": "Dukkana",
+    "light": "Ifaa",
+    "system": "Kan Sirnaa",
+    "feedback": "Hurgufama fi Sagalee",
+    "vibration": "Hurgufama Tuqaa irratti",
+    "clickSound": "Sagalee Lakkoofsaa",
+    "offlineData": "Kuusaa Interneeta Malee",
+    "storageUsed": "Iddoo Itti Fayyadaman",
+    "clearData": "Kuusaa Qulqulleessi",
+    "about": "Waa'ee NoorDaily",
+    "version": "Gosa"
+  },
+  "auth": {
+    "login": "Seeni",
+    "register": "Herrega Bani",
+    "logout": "Ba'i",
+    "guestMode": "Haala Keessummaa",
+    "guestNotice": "Akka keessummaatti fayyadamaa jirtu. Daataan hundi meeshaa keessan irratti kuufama.",
+    "email": "Imeelii",
+    "password": "Jecha Darbiinsa",
+    "fullName": "Maqaa Guutuu",
+    "syncNow": "Amma Qindeessi",
+    "synced": "Duumessatti Qindaa'eera",
+    "offline": "Haala Interneeta Malee"
+  }
+}
+
