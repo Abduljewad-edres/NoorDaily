@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { visualGuides } from '../features/images/imagesData';
 import { db } from '../database/db';
+import { GuideIllustration } from '../components/common/GuideIllustration';
 
 export const Guides = () => {
   const { t } = useTranslation();
@@ -148,19 +149,29 @@ export const Guides = () => {
               </div>
 
               {/* Steps Visual Grid */}
-              <div className="p-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
+              <div className="p-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                 {guide.steps.map((st) => (
                   <div
                     key={st.step}
-                    className="rounded-2xl p-4 bg-gray-50 dark:bg-gray-700/40 border border-gray-100 dark:border-gray-700/60 flex flex-col justify-between"
+                    className="rounded-2xl p-4 bg-gray-50 dark:bg-gray-700/40 border border-gray-100 dark:border-gray-700/60 flex flex-col justify-between hover:shadow-md transition-shadow"
                   >
                     <div>
-                      <div className="w-7 h-7 rounded-lg bg-[#064E3B] text-white text-xs font-bold flex items-center justify-center mb-2">
-                        {st.step}
+                      {/* Visual Posture/Action Illustration */}
+                      <GuideIllustration
+                        guideId={guide.id}
+                        step={st.step}
+                        className="w-full h-36 rounded-xl overflow-hidden mb-3 shadow-xs border border-gray-200/50 dark:border-gray-600/40"
+                      />
+
+                      <div className="flex items-center gap-2 mb-2">
+                        <div className="w-6 h-6 rounded-lg bg-[#064E3B] text-white text-xs font-bold flex items-center justify-center shrink-0">
+                          {st.step}
+                        </div>
+                        <h4 className="font-bold text-xs text-gray-900 dark:text-gray-100 line-clamp-1">
+                          {st.title}
+                        </h4>
                       </div>
-                      <h4 className="font-bold text-xs text-gray-900 dark:text-gray-100 mb-1">
-                        {st.title}
-                      </h4>
+
                       <p className="text-[11px] text-gray-600 dark:text-gray-400 leading-relaxed">
                         {st.desc}
                       </p>
@@ -230,17 +241,26 @@ export const Guides = () => {
               {selectedGuide.steps.map((st) => (
                 <div
                   key={st.step}
-                  className="rounded-2xl p-5 bg-gray-900 border border-gray-800 text-white shadow-xl"
+                  className="rounded-2xl p-5 bg-gray-900 border border-gray-800 text-white shadow-xl flex flex-col justify-between"
                 >
-                  <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 text-emerald-950 font-extrabold flex items-center justify-center mb-3">
-                    {st.step}
+                  <GuideIllustration
+                    guideId={selectedGuide.id}
+                    step={st.step}
+                    className="w-full h-52 rounded-xl overflow-hidden mb-4 shadow-md border border-gray-700/60"
+                  />
+                  <div>
+                    <div className="flex items-center gap-2.5 mb-2">
+                      <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 text-emerald-950 font-extrabold flex items-center justify-center shrink-0">
+                        {st.step}
+                      </div>
+                      <h4 className="font-bold text-base text-amber-200">
+                        {st.title}
+                      </h4>
+                    </div>
+                    <p className="text-xs text-gray-300 leading-relaxed">
+                      {st.desc}
+                    </p>
                   </div>
-                  <h4 className="font-bold text-base text-amber-200 mb-1">
-                    {st.title}
-                  </h4>
-                  <p className="text-xs text-gray-300 leading-relaxed">
-                    {st.desc}
-                  </p>
                 </div>
               ))}
             </div>

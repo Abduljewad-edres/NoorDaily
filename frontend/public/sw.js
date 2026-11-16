@@ -1,4 +1,4 @@
-const CACHE_NAME = 'noordaily-cache-v7';
+const CACHE_NAME = 'noordaily-cache-v8';
 
 // Essential initial assets to cache on install
 const PRECACHE_ASSETS = [
@@ -19,7 +19,7 @@ const PRECACHE_ASSETS = [
   '/books/cover-salah.svg',
   '/books/cover-qawaid.svg',
   '/books/cover-hisn.svg',
-  '/books/cover-riyadh.svg',
+  '/books/cover-qudsi.svg',
   '/books/cover-prophets.svg'
 ];
 
