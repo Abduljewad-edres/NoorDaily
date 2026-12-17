@@ -5,6 +5,7 @@ import {
   Bookmark, 
   Trash2, 
   BookOpen, 
+  BookOpenText,
   HeartHandshake, 
   Compass, 
   Lightbulb, 
@@ -39,6 +40,8 @@ export const Favorites = () => {
   const getIcon = (type) => {
     switch (type) {
       case 'book': return BookOpen;
+      case 'quran': return BookOpenText;
+      case 'asma': return Sparkles;
       case 'adhkar': return HeartHandshake;
       case 'guide': return Compass;
       case 'tip': return Lightbulb;
@@ -51,6 +54,11 @@ export const Favorites = () => {
       case 'book':
         const bookId = item.contentId.split('__')[0];
         return `/books?book=${bookId}`;
+      case 'quran':
+        const surahId = item.contentId.split(':')[0];
+        return `/quran?surah=${surahId}`;
+      case 'asma':
+        return `/names`;
       case 'adhkar':
         return `/adhkar`;
       case 'guide':
@@ -84,8 +92,10 @@ export const Favorites = () => {
       <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none">
         {[
           { id: 'all', label: 'All Items' },
+          { id: 'quran', label: 'Quran' },
           { id: 'adhkar', label: 'Adhkar' },
           { id: 'book', label: 'Books' },
+          { id: 'asma', label: '99 Names' },
           { id: 'guide', label: 'Guides' },
           { id: 'tip', label: 'Tips' }
         ].map((tab) => (

@@ -10,7 +10,13 @@ import {
   X, 
   ChevronRight,
   ShieldCheck,
-  Sparkles
+  Sparkles,
+  Clock,
+  Compass,
+  BookOpenText,
+  BrainCircuit,
+  CalendarDays,
+  Calculator
 } from 'lucide-react';
 
 export const MoreDrawer = ({ isOpen, onClose }) => {
@@ -19,6 +25,55 @@ export const MoreDrawer = ({ isOpen, onClose }) => {
   if (!isOpen) return null;
 
   const moreItems = [
+    {
+      to: '/quran',
+      label: t('nav.quran', { defaultValue: 'Essential Quran' }),
+      desc: 'Daily Surahs, Juz ’Amma & audio recitation',
+      icon: BookOpenText,
+      color: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
+    },
+    {
+      to: '/prayers',
+      label: t('nav.prayers', { defaultValue: 'Prayer Times' }),
+      desc: 'Offline Salah schedule & next prayer timer',
+      icon: Clock,
+      color: 'bg-teal-100 text-teal-800 dark:bg-teal-950/60 dark:text-teal-300'
+    },
+    {
+      to: '/qibla',
+      label: t('nav.qibla', { defaultValue: 'Qibla Direction' }),
+      desc: 'Compass & bearing toward Makkah',
+      icon: Compass,
+      color: 'bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300'
+    },
+    {
+      to: '/names',
+      label: t('nav.names', { defaultValue: '99 Names of Allah' }),
+      desc: 'Asma’ul Husna & flashcard study mode',
+      icon: Sparkles,
+      color: 'bg-yellow-100 text-yellow-800 dark:bg-yellow-950/60 dark:text-yellow-300'
+    },
+    {
+      to: '/quiz',
+      label: t('nav.quiz', { defaultValue: 'Islamic Quiz' }),
+      desc: 'Interactive Aqeedah, Seerah & Hadith challenges',
+      icon: BrainCircuit,
+      color: 'bg-indigo-100 text-indigo-800 dark:bg-indigo-950/60 dark:text-indigo-300'
+    },
+    {
+      to: '/calendar',
+      label: t('nav.calendar', { defaultValue: 'Hijri Calendar' }),
+      desc: 'White Days, fasting reminders & events',
+      icon: CalendarDays,
+      color: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-400'
+    },
+    {
+      to: '/zakat',
+      label: t('nav.zakat', { defaultValue: 'Zakat Calculator' }),
+      desc: 'Offline 2.5% wealth & Nisab calculator',
+      icon: Calculator,
+      color: 'bg-teal-100 text-teal-700 dark:bg-teal-950/50 dark:text-teal-400'
+    },
     {
       to: '/tips',
       label: t('nav.tips'),
@@ -36,7 +91,7 @@ export const MoreDrawer = ({ isOpen, onClose }) => {
     {
       to: '/favorites',
       label: t('nav.favorites'),
-      desc: 'Saved books, adhkar, and guides',
+      desc: 'Saved books, Quran, adhkar, and guides',
       icon: Bookmark,
       color: 'bg-teal-100 text-teal-700 dark:bg-teal-950/50 dark:text-teal-400'
     },

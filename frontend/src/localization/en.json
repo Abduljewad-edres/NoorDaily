@@ -14,7 +14,14 @@
     "notes": "Personal Notes",
     "favorites": "Favorites",
     "settings": "Settings",
-    "profile": "Profile"
+    "profile": "Profile",
+    "quran": "Essential Quran",
+    "prayers": "Prayer Times",
+    "qibla": "Qibla Direction",
+    "names": "99 Names of Allah",
+    "quiz": "Islamic Quiz",
+    "calendar": "Hijri Calendar",
+    "zakat": "Zakat Calculator"
   },
   "home": {
     "welcome": "Peace be upon you",

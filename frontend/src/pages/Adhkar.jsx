@@ -14,6 +14,7 @@ import {
 import { adhkarCategories, adhkarData } from '../features/adhkar/adhkarData';
 import { soundService } from '../utils/audioFeedback';
 import { db } from '../database/db';
+import { shareOrDownloadCard } from '../utils/shareCard';
 
 export const Adhkar = () => {
   const { t, i18n } = useTranslation();
@@ -96,6 +97,22 @@ export const Adhkar = () => {
     showToast('Dhikr copied to clipboard');
   };
 
+  const handleShareCard = async (item, e) => {
+    e.stopPropagation();
+    const translationText = item.translations[currentLang] || item.translations.en;
+    const res = await shareOrDownloadCard(
+      {
+        badge: 'Daily Adhkar',
+        title: item.title,
+        arabicText: item.arabicText,
+        bodyText: translationText,
+        reference: item.reference
+      },
+      `noordaily-adhkar-${item.id}.png`
+    );
+    if (res === 'downloaded') showToast('Adhkar card image saved!');
+  };
+
   const showToast = (msg) => {
     setToastMessage(msg);
     setTimeout(() => setToastMessage(''), 2000);
@@ -176,6 +193,13 @@ export const Adhkar = () => {
                 </div>
 
                 <div className="flex items-center gap-1.5">
+                  <button
+                    onClick={(e) => handleShareCard(item, e)}
+                    className="p-1.5 rounded-lg text-gray-400 hover:text-emerald-700 dark:hover:text-amber-300 transition"
+                    title="Share Image Card"
+                  >
+                    <Share2 className="w-3.5 h-3.5" />
+                  </button>
                   <button
                     onClick={(e) => handleCopy(item, e)}
                     className="p-1.5 rounded-lg text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 transition"

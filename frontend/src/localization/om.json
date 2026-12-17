@@ -14,7 +14,14 @@
     "notes": "Yaadannoo",
     "favorites": "Jaallatamoo",
     "settings": "Qindaa'ina",
-    "profile": "Eenyummaa"
+    "profile": "Eenyummaa",
+    "quran": "Suuraalee Qur'aanaa",
+    "prayers": "Yeroo Salaataa",
+    "qibla": "Kallattii Qiblaa",
+    "names": "Maqaalee Allaah 99n",
+    "quiz": "Gaaffii fi Deebii Islaamaa",
+    "calendar": "Kaaleendarii Hijrii",
+    "zakat": "Shallaggii Zakaa"
   },
   "home": {
     "welcome": "Assalaamu Aleykum Warahmatullaahi",

@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { tipsData } from '../features/tips/tipsData';
 import { db } from '../database/db';
+import { shareOrDownloadCard } from '../utils/shareCard';
 
 export const Tips = () => {
   const { t } = useTranslation();
@@ -41,6 +42,20 @@ export const Tips = () => {
     setCopiedId(tip.id);
     showToast(t('tips.copied'));
     setTimeout(() => setCopiedId(null), 2000);
+  };
+
+  const handleShareCard = async (tip) => {
+    const res = await shareOrDownloadCard(
+      {
+        badge: 'NoorDaily Islamic Reminder',
+        title: tip.title,
+        arabicText: tip.arabicText,
+        bodyText: tip.content,
+        reference: tip.reference
+      },
+      `noordaily-${tip.id}.png`
+    );
+    if (res === 'downloaded') showToast('Reminder image card saved!');
   };
 
   const toggleBookmark = async (tip) => {
@@ -141,6 +156,14 @@ export const Tips = () => {
                 </div>
 
                 <div className="flex items-center gap-1.5">
+                  <button
+                    onClick={() => handleShareCard(tip)}
+                    className="p-1.5 rounded-lg text-gray-400 hover:text-emerald-700 dark:hover:text-amber-300 transition"
+                    title="Share Image Card"
+                  >
+                    <Share2 className="w-4 h-4" />
+                  </button>
+
                   <button
                     onClick={() => handleCopy(tip)}
                     className="p-1.5 rounded-lg text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 transition"
